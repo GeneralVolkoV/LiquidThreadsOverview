@@ -1,0 +1,43 @@
+{
+	"name": "Flow Overview",
+	"author": "VolkoV",
+	"version": "1.7.0",
+	"url": "https://www.garetien.de",
+	"descriptionmsg": "flowoverview-description",
+	"license-name": "GPL-2.0-or-later",
+	"type": "specialpage",
+	"requires": {
+		"MediaWiki": ">= 1.42.0"
+	},
+	"AutoloadClasses": {
+		"FlowOverview": "FlowOverview.php"
+	},
+	"MessagesDirs": {
+		"FlowOverview": [
+			"i18n"
+		]
+	},
+	"ExtensionMessagesFiles": {
+		"FlowOverviewAlias": "FlowOverview.alias.php"
+	},
+	"SpecialPages": {
+		"FlowOverview": "FlowOverview"
+	},
+	"ResourceFileModulePaths": {
+		"localBasePath": "modules",
+		"remoteExtPath": "FlowOverview/modules"
+	},
+	"ResourceModules": {
+		"ext.FlowOverview": {
+			"packageFiles": [
+				"FlowOverview.js"
+			]
+		},
+		"ext.FlowOverview.styles": {
+			"styles": [
+				"FlowOverview.css"
+			]
+		}
+	},
+	"manifest_version": 2
+}

@@ -1,0 +1,31 @@
+{
+	"@metadata": {
+		"authors": [
+			"VolkoV"
+		]
+	},
+	"flowoverview": "Flow Übersicht",
+	"flowoverview-description": "Übersicht über die letzten Flow-Diskussionen",
+	"flowoverview-article": "Artikel",
+	"flowoverview-topic": "Thema",
+	"flowoverview-status": "Status",
+	"flowoverview-time": "Zeit",
+	"flowoverview-explanation": "Themen $1 bis $2, neueste zuerst.",
+	"flowoverview-c": "A",
+	"flowoverview-s": "Z",
+	"flowoverview-d": "G",
+	"flowoverview-hideclosed": "Abgeschlossene ausblenden",
+	"flowoverview-hidesummarized": "Zusammengefasste ausblenden",
+	"flowoverview-hidedeleted": "Gelöschte ausblenden",
+	"flowoverview-creator": "Erstellt von",
+	"flowoverview-participants": "Beteiligte",
+	"flowoverview-apply": "Anzeigen",
+	"flowoverview-none": "Keine Themen gefunden.",
+	"flowoverview-prev": "vorherige $1",
+	"flowoverview-next": "nächste $1",
+	"flowoverview-more": "Mehr in der Flow-Übersicht",
+	"flowoverview-scope": "Themen:",
+	"flowoverview-scope-all": "Alle",
+	"flowoverview-scope-participated": "Mit meiner Beteiligung",
+	"flowoverview-scope-created": "Von mir eröffnet"
+}

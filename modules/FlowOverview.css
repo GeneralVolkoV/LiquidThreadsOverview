@@ -1,0 +1,8 @@
+/* Topics the logged-in user took part in */
+.flowoverview tr.flowoverviewmine > td {
+	background-color: var( --background-color-progressive-subtle, #f1f4fd );
+}
+
+.flowoverview tr.flowoverviewmine > td:first-child {
+	box-shadow: inset 4px 0 0 var( --border-color-progressive, #36c );
+}
